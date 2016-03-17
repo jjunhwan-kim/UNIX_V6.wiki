@@ -1,5 +1,5 @@
 * Markdown
-  * [Ex : marxi][1]  
+  * [Ex : Marxi][1]  
   * [Ex : Github guides][2]
 
 [1]:http://marxi.co/#fn:demo
